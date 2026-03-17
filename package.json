@@ -1,0 +1,22 @@
+{
+  "name": "mastra-civic",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "chat": "tsx src/chat.ts",
+    "dev": "tsx src/chat.ts"
+  },
+  "dependencies": {
+    "@mastra/core": "latest",
+    "@mastra/mcp": "latest",
+    "@ai-sdk/anthropic": "latest",
+    "dotenv": "latest",
+    "fastify": "latest",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "tsx": "latest",
+    "@types/node": "latest"
+  }
+}
